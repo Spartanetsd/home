@@ -1,5 +1,5 @@
 /* PROJECT HOME — 2027 · офлайн-кеш для GitHub Pages. Покладіть поруч з index.html. */
-var CACHE = 'project-home-2027-v2';
+var CACHE = 'project-home-2027-v3';
 var CORE = ['./', './index.html'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(CORE); }).then(function () { return self.skipWaiting(); }));
